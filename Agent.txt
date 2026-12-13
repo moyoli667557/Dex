@@ -14,9 +14,7 @@
 	Discord Server: https://discord.gg/jnXFq2VBgU
 ]]
 
--- Main vars
-local Main, Explorer, Properties, ScriptViewer, ThreeDViewer, SSPanel, DatastoreEditor, DexHoney, DefaultSettings, Notebook, Serializer, Lib, WelcomeMsg
-local API, RMD
+-- Main vars local Main, Explorer, Properties, ScriptViewer, ThreeDViewer, SSPanel, DatastoreEditor, DexHoney, DefaultSettings, Notebook, Serializer, Lib, WelcomeMsg local API, RMD
 
 game:GetService("ServerScriptService")
 game:GetService("ServerStorage")
