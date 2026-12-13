@@ -12,7 +12,7 @@
 	
 	Discord Server: https://discord.gg/jnXFq2VBgU
 ]]
-
+--[[
 local selection
 local nodes = {}
 
@@ -50,7 +50,7 @@ local cloneref = cloneref or function(ref)
 		end
 	end
 	return f.invalidate
-end
+end]]
 
 -- Main vars
 local Main, Explorer, Properties, ScriptViewer, ThreeDViewer, SSPanel, DatastoreEditor, DexHoney, DefaultSettings, Notebook, Serializer, Lib, WelcomeMsg 
